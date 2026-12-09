@@ -1,0 +1,63 @@
+{
+  "name": "root",
+  "globalData": {
+    "ambientCoeff": 0.4,
+    "diffuseCoeff": 0.7,
+    "specularCoeff": 0.5,
+    "transparentCoeff": 0
+  },
+  "cameraData": {
+    "position": [
+      0.9,
+      1.2,
+      0.9
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "focus": [
+      6,
+      0.9,
+      8
+    ],
+    "heightAngle": 55
+  },
+  "groups": [
+    {
+      "lights": [
+        {
+          "type": "directional",
+          "color": [
+            0.9,
+            0.85,
+            0.8
+          ],
+          "direction": [
+            -0.4,
+            -1,
+            -0.3
+          ]
+        }
+      ]
+    },
+    {
+      "lights": [
+        {
+          "type": "directional",
+          "color": [
+            0.2,
+            0.22,
+            0.3
+          ],
+          "direction": [
+            0.5,
+            -0.6,
+            0.6
+          ]
+        }
+      ]
+    }
+  ]
+}
